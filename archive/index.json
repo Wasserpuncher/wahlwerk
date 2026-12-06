@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T13:55:26.869Z",
-  "totalSnapshots": 172,
-  "totalBytes": 87757773,
-  "totalCompressedBytes": 8270706,
-  "headChain": "aa6cf5d8c91115df0540fcda364007467facc4e4c0cae8093da4cc03b1ffdc2b",
+  "generatedAt": "2026-12-06T22:55:23.126Z",
+  "totalSnapshots": 174,
+  "totalBytes": 88806938,
+  "totalCompressedBytes": 8369538,
+  "headChain": "8bd256fb4baa0dde231f4428ca57baf49151338400fc890b9f97cee6ec981e71",
   "sources": {
     "lokal": {
       "snapshots": 2,
@@ -28,10 +28,10 @@
       ]
     },
     "dawum-api": {
-      "snapshots": 85,
+      "snapshots": 86,
       "firstRecordedAt": "2026-08-16T16:57:33.305Z",
-      "lastRecordedAt": "2026-12-05T13:43:27.172Z",
-      "bytes": 87737046,
+      "lastRecordedAt": "2026-12-06T22:55:23.028Z",
+      "bytes": 88786186,
       "license": "ODC Open Database License (ODbL) 1.0",
       "sourceUrl": "https://api.dawum.de/",
       "entries": [
@@ -1139,14 +1139,27 @@
             "oldestSurvey": "2017-01-18",
             "newestSurvey": "2026-12-04"
           }
+        },
+        {
+          "seq": 173,
+          "recordedAt": "2026-12-06T22:55:23.028Z",
+          "contentHash": "ffa318a47d9f2880caf307b2bfb5a17389da5dc6372756b8c4be51c96bcfddfa",
+          "meta": {
+            "surveys": 4030,
+            "parliaments": 18,
+            "institutes": 22,
+            "sourceLastUpdate": "2026-12-06T16:43:47+01:00",
+            "oldestSurvey": "2017-01-18",
+            "newestSurvey": "2026-12-05"
+          }
         }
       ]
     },
     "dawum-last-update": {
-      "snapshots": 85,
+      "snapshots": 86,
       "firstRecordedAt": "2026-08-16T16:57:33.408Z",
-      "lastRecordedAt": "2026-12-05T13:43:27.327Z",
-      "bytes": 2125,
+      "lastRecordedAt": "2026-12-06T22:55:23.125Z",
+      "bytes": 2150,
       "license": "ODC Open Database License (ODbL) 1.0",
       "sourceUrl": "https://api.dawum.de/last_update.txt",
       "entries": [
@@ -1658,6 +1671,12 @@
           "seq": 172,
           "recordedAt": "2026-12-05T13:43:27.327Z",
           "contentHash": "7b3305fa29ccb0facd6b899ae86adae99081e3bdd32ba70d64bd684e7aeaef07",
+          "meta": {}
+        },
+        {
+          "seq": 174,
+          "recordedAt": "2026-12-06T22:55:23.125Z",
+          "contentHash": "10bceb08d85c1efee95f3f8d7bd953f55e63f4a7c3bcb198d8911a7330685e44",
           "meta": {}
         }
       ]
